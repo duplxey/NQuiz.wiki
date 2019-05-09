@@ -1,3 +1,11 @@
+## Quiz structure
+Each quiz consists of:
+- Name
+- Description
+- Category (QuizCategory)
+- Difficulty (QuizDifficulty)
+- Questions
+
 ## Creating a new quiz
 In order to create a new quiz use the following command:  
 `quiz register <name_of_your_quiz>`
